@@ -3,263 +3,104 @@
     {
       "id": 1,
       "name": "Somchai Srisawat",
-      "username": "SomchaiSrisawat",
-      "email": "somchaisrisawat@example.com",
-      "address": {
-        "street": "Nimman Rd",
-        "suite": "Apt. 101",
-        "city": "Chiang Mai",
-        "zipcode": "50010-1001",
-        "geo": {
-          "lat": "16.9884",
-          "lng": "103.9293"
-        }
-      },
-      "phone": "081-917-5974",
-      "website": "somchaisrisawat.dev",
-      "company": {
-        "name": "Byteforge Solutions",
-        "catchPhrase": "Synergize scalable e-commerce",
-        "bs": "e-enable innovative applications"
-      }
+      "email": "somchai@example.com",
+      "phone": "081-234-5678",
+      "address": "123 Nimman Rd, Chiang Mai",
+      "company": "Byteforge Solutions"
     },
     {
       "id": 2,
       "name": "Napat Thongdee",
-      "username": "NapatThongdee",
-      "email": "napatthongdee@example.com",
-      "address": {
-        "street": "Sukhumvit Rd",
-        "suite": "Apt. 102",
-        "city": "Bangkok",
-        "zipcode": "50020-1002",
-        "geo": {
-          "lat": "16.2656",
-          "lng": "101.1449"
-        }
-      },
-      "phone": "082-530-6625",
-      "website": "napatthongdee.dev",
-      "company": {
-        "name": "Northwind Digital",
-        "catchPhrase": "Reinvent global markets",
-        "bs": "harness cross-media synergies"
-      }
+      "email": "napat@example.com",
+      "phone": "082-345-6789",
+      "address": "45 Sukhumvit Rd, Bangkok",
+      "company": "Northwind Digital"
     },
     {
       "id": 3,
       "name": "Kanya Kittipong",
-      "username": "KanyaKittipong",
-      "email": "kanyakittipong@example.com",
-      "address": {
-        "street": "Ratchadamnoen Ave",
-        "suite": "Apt. 103",
-        "city": "Phuket",
-        "zipcode": "50030-1003",
-        "geo": {
-          "lat": "9.3292",
-          "lng": "103.0808"
-        }
-      },
-      "phone": "083-621-5676",
-      "website": "kanyakittipong.dev",
-      "company": {
-        "name": "PixelCraft Studio",
-        "catchPhrase": "Envisioned client-centric platforms",
-        "bs": "leverage agile mindshare"
-      }
+      "email": "kanya@example.com",
+      "phone": "083-456-7890",
+      "address": "78 Thapae Rd, Chiang Mai",
+      "company": "PixelCraft Studio"
     },
     {
       "id": 4,
       "name": "Wichai Boonmee",
-      "username": "WichaiBoonmee",
-      "email": "wichaiboonmee@example.com",
-      "address": {
-        "street": "Huay Kaew Rd",
-        "suite": "Apt. 104",
-        "city": "Khon Kaen",
-        "zipcode": "50040-1004",
-        "geo": {
-          "lat": "6.3309",
-          "lng": "99.7059"
-        }
-      },
-      "phone": "084-323-7651",
-      "website": "wichaiboonmee.dev",
-      "company": {
-        "name": "Cloudline Systems",
-        "catchPhrase": "Grow visionary partnerships",
-        "bs": "matrix best-of-breed schemas"
-      }
+      "email": "wichai@example.com",
+      "phone": "084-567-8901",
+      "address": "12 Rama IX Rd, Bangkok",
+      "company": "Cloudline Systems"
     },
     {
       "id": 5,
       "name": "Suda Sukhum",
-      "username": "SudaSukhum",
-      "email": "sudasukhum@example.com",
-      "address": {
-        "street": "Silom Rd",
-        "suite": "Apt. 105",
-        "city": "Nakhon Ratchasima",
-        "zipcode": "50050-1005",
-        "geo": {
-          "lat": "8.8593",
-          "lng": "104.1501"
-        }
-      },
-      "phone": "085-375-6581",
-      "website": "sudasukhum.dev",
-      "company": {
-        "name": "Ironleaf Tech",
-        "catchPhrase": "Empower dynamic e-services",
-        "bs": "streamline dot-com portals"
-      }
+      "email": "suda@example.com",
+      "phone": "085-678-9012",
+      "address": "9 Huay Kaew Rd, Chiang Mai",
+      "company": "Ironleaf Tech"
     }
   ],
   "posts": [
     {
       "userId": 1,
       "id": 1,
-      "title": "Testing components effectively",
-      "body": "A short reflection on testing components effectively and how it changed the way I approach my coursework."
+      "title": "Getting started with Vue Router",
+      "body": "Notes on how I set up routing for this project."
     },
     {
       "userId": 1,
       "id": 2,
-      "title": "Lessons learned this semester",
-      "body": "A short reflection on lessons learned this semester and how it changed the way I approach my coursework."
+      "title": "Understanding component lifecycle",
+      "body": "A quick summary of what I learned this week."
     },
     {
-      "userId": 1,
+      "userId": 2,
       "id": 3,
-      "title": "Weekend project retrospective",
-      "body": "I learned a lot about weekend project retrospective while building this project. Definitely something I'll reuse later."
+      "title": "Why state management matters",
+      "body": "Some thoughts after building my first app with shared state."
     },
     {
-      "userId": 1,
+      "userId": 2,
       "id": 4,
-      "title": "Handling 404 pages gracefully",
-      "body": "Documenting my process for handling 404 pages gracefully so future me remembers what worked and what didn't."
+      "title": "Tips for clean API integration",
+      "body": "Writing down a few things that made fetching data easier."
     },
     {
-      "userId": 1,
+      "userId": 3,
       "id": 5,
-      "title": "Thoughts on REST API design",
-      "body": "I learned a lot about thoughts on rest api design while building this project. Definitely something I'll reuse later."
+      "title": "My experience with nested routes",
+      "body": "Nested routes were tricky at first but made sense once I saw the pattern."
     },
     {
-      "userId": 1,
+      "userId": 3,
       "id": 6,
-      "title": "Refactoring my Home view",
-      "body": "Some notes and gotchas I ran into related to refactoring my home view during this assignment."
-    },
-    {
-      "userId": 2,
-      "id": 7,
       "title": "Debugging async data fetching",
-      "body": "Some notes and gotchas I ran into related to debugging async data fetching during this assignment."
+      "body": "A short note on tracking down a bug in my fetch calls."
     },
     {
-      "userId": 2,
+      "userId": 4,
+      "id": 7,
+      "title": "Best practices for reusable components",
+      "body": "Reflecting on how I structured my components this semester."
+    },
+    {
+      "userId": 4,
       "id": 8,
-      "title": "Weekend project retrospective",
-      "body": "Documenting my process for weekend project retrospective so future me remembers what worked and what didn't."
+      "title": "Handling 404 pages gracefully",
+      "body": "Adding a catch-all route made the app feel more complete."
     },
     {
-      "userId": 2,
+      "userId": 5,
       "id": 9,
-      "title": "Understanding component lifecycle",
-      "body": "This week I spent time working on understanding component lifecycle. It took a while to get right but the results were worth it."
+      "title": "Working with dynamic route params",
+      "body": "Dynamic params let me build one view for all users."
     },
     {
-      "userId": 2,
+      "userId": 5,
       "id": 10,
-      "title": "Getting started with Vue Router",
-      "body": "A short reflection on getting started with vue router and how it changed the way I approach my coursework."
-    },
-    {
-      "userId": 2,
-      "id": 11,
-      "title": "Understanding component lifecycle",
-      "body": "Some notes and gotchas I ran into related to understanding component lifecycle during this assignment."
-    },
-    {
-      "userId": 2,
-      "id": 12,
-      "title": "Refactoring my Home view",
-      "body": "Documenting my process for refactoring my home view so future me remembers what worked and what didn't."
-    },
-    {
-      "userId": 3,
-      "id": 13,
-      "title": "Working with dynamic route params",
-      "body": "A short reflection on working with dynamic route params and how it changed the way I approach my coursework."
-    },
-    {
-      "userId": 3,
-      "id": 14,
-      "title": "Lessons learned this semester",
-      "body": "Some notes and gotchas I ran into related to lessons learned this semester during this assignment."
-    },
-    {
-      "userId": 3,
-      "id": 15,
-      "title": "Understanding component lifecycle",
-      "body": "I learned a lot about understanding component lifecycle while building this project. Definitely something I'll reuse later."
-    },
-    {
-      "userId": 3,
-      "id": 16,
-      "title": "Lessons learned this semester",
-      "body": "Some notes and gotchas I ran into related to lessons learned this semester during this assignment."
-    },
-    {
-      "userId": 4,
-      "id": 17,
-      "title": "Testing components effectively",
-      "body": "I learned a lot about testing components effectively while building this project. Definitely something I'll reuse later."
-    },
-    {
-      "userId": 4,
-      "id": 18,
-      "title": "Refactoring my Home view",
-      "body": "This week I spent time working on refactoring my home view. It took a while to get right but the results were worth it."
-    },
-    {
-      "userId": 4,
-      "id": 19,
-      "title": "Handling 404 pages gracefully",
-      "body": "A short reflection on handling 404 pages gracefully and how it changed the way I approach my coursework."
-    },
-    {
-      "userId": 4,
-      "id": 20,
-      "title": "Handling 404 pages gracefully",
-      "body": "Some notes and gotchas I ran into related to handling 404 pages gracefully during this assignment."
-    },
-    {
-      "userId": 5,
-      "id": 21,
-      "title": "My favorite VSCode extensions",
-      "body": "I learned a lot about my favorite vscode extensions while building this project. Definitely something I'll reuse later."
-    },
-    {
-      "userId": 5,
-      "id": 22,
-      "title": "Working with dynamic route params",
-      "body": "I learned a lot about working with dynamic route params while building this project. Definitely something I'll reuse later."
-    },
-    {
-      "userId": 5,
-      "id": 23,
       "title": "Weekend project retrospective",
-      "body": "Some notes and gotchas I ran into related to weekend project retrospective during this assignment."
-    },
-    {
-      "userId": 5,
-      "id": 24,
-      "title": "Refactoring my Home view",
-      "body": "Some notes and gotchas I ran into related to refactoring my home view during this assignment."
+      "body": "Looking back at what worked and what I'd do differently."
     }
   ]
 }
